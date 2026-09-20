@@ -1,131 +1,338 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+SRIRAM+S;AI%2FML+Engineer+%7C+Full+Stack+Dev;React+%7C+Spring+Boot" alt="Typing SVG" />
-</h1>
+<div align="center">
 
-<p align="center">
-  <a href="mailto:sriram.s2024aiml@sece.ac.in"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/sriram-s-a7382a329/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/Sriram7755"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://sriram-portfolio7.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white"/></a>
+# 👋 Hi, I'm **SRIRAM S**
+
+### `AI/ML` × `Java Backend` × `Agentic AI` × `Cloud`
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&pause=900&color=00D9FF&center=true&vCenter=true&width=750&lines=Building+AI-powered+systems;Engineering+with+Java+%2B+Spring+Boot;Exploring+Agentic+AI+%26+RAG;Turning+ideas+into+working+products" alt="Typing SVG" />
+
+<br/>
+
+<a href="mailto:sriram.s2024aiml@sece.ac.in">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/sriram-s-a7382a329/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/Sriram7755">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://sriram-portfolio7.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Sriram7755&label=Profile%20Views&color=00D9FF&style=flat" alt="Profile Views"/>
+
+</div>
+
+---
+
+## 🧠 About Me
+
+I'm **Sriram S**, a 3rd-year **B.E. Computer Science & Engineering (AI & ML)** student at **Sri Eshwar College of Engineering**.
+
+I enjoy building systems where **software engineering meets artificial intelligence** — from Java/Spring Boot backends to RAG pipelines, AI agents, computer vision systems, and cloud infrastructure.
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│  CURRENT FOCUS                                               │
+├──────────────────────────────────────────────────────────────┤
+│  ☕ Java + Spring Boot       → Backend / SDE Engineering     │
+│  🤖 AI / ML                 → Intelligent Applications      │
+│  🧠 Agentic AI              → LangGraph / AI Agents         │
+│  🔎 RAG                     → Retrieval + LLM Systems        │
+│  ☁️ AWS                     → Cloud Fundamentals             │
+│  🐳 Docker                  → Deployment & Infrastructure    │
+│  🧩 DSA + CS Fundamentals   → Interview Preparation         │
+└──────────────────────────────────────────────────────────────┘
+```
+
+> **My goal:** Build practical software systems that combine strong engineering fundamentals with useful AI.
+
+---
+
+## ⚡ What I'm Building Now
+
+### 💊 MediQR — MLOps-powered Pharmacy Platform
+
+A pharmacy management platform designed around **digital prescriptions, medicine information, demand prediction and ML lifecycle management**.
+
+**Focus:** `FastAPI` `PostgreSQL` `MLflow` `DVC` `Docker` `Prometheus` `Grafana`
+
+---
+
+### ⚖️ Lexora — Legal AI Assistant
+
+An AI-powered legal research and assistance platform combining **RAG, semantic retrieval, court-case knowledge and conversational AI**.
+
+**Focus:** `Python` `React` `FAISS` `Transformers` `LangGraph` `OpenRouter`
+
+---
+
+### 🧑‍🏫 Mentora AI — Multi-Agent Learning System
+
+An AI learning platform exploring **agentic workflows**, where specialized agents collaborate to help users learn, plan and execute tasks.
+
+**Focus:** `React` `FastAPI` `LangGraph` `Ollama` `Qwen`
+
+---
+
+### 🧠 RecallIQ — AI-powered Developer Tooling
+
+A developer-focused system exploring intelligent retrieval and contextual access to information across development workflows.
+
+**Focus:** `Spring Boot` `MongoDB` `GitHub API` `React`
+
+---
+
+### 🤖 JARVIS — Local AI Assistant
+
+A lightweight local AI assistant designed to work without requiring a dedicated GPU.
+
+**Focus:** `Ollama` `Qwen` `Whisper` `Edge TTS` `SQLite`
+
+---
+
+## 🏗️ Engineering Stack
+
+### 👨‍💻 Languages
+
+<p>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</p>
+
+### ☕ Backend & APIs
+
+<p>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge"/>
+</p>
+
+### 🤖 AI / ML
+
+<p>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+</p>
+
+### 🧠 Generative & Agentic AI
+
+<p>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-00D9FF?style=for-the-badge&logoColor=black"/>
+<img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge"/>
+</p>
+
+### 🌐 Frontend
+
+<p>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+</p>
+
+### 🗄️ Databases
+
+<p>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
+</p>
+
+### ☁️ Cloud & DevOps
+
+<p>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge"/>
+</p>
+
+### 🛠️ Developer Tools
+
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
 </p>
 
 ---
 
-## 🎓 About Me
+## 🧩 Computer Science Foundations
 
-```yaml
-name       : Sriram S
-education  : B.E. CSE (AI & ML) — Sri Eshwar College of Engineering
-cgpa       : 8.1 (Up to 2nd Sem)
-batch      : 2024 – 2028
-location   : Tamil Nadu, India
-phone      : +91 6383422492
-passion    : Building AI-powered apps that solve real-world problems
+```text
+Data Structures & Algorithms
+        │
+        ├── Arrays / Strings
+        ├── Linked Lists
+        ├── Trees / Graphs
+        ├── Recursion / Backtracking
+        └── Dynamic Programming
+
+Core CS
+        │
+        ├── OOP
+        ├── DBMS
+        ├── Operating Systems
+        ├── Computer Networks
+        └── System Design
 ```
+
+Currently strengthening these fundamentals alongside **Java backend development and AI engineering**.
 
 ---
 
-## 💼 Internship
+## 📊 Coding Journey
 
-**MERN Stack Developer — Better Tomorrow**
-
-Built *Learning Roadmap*, a personalized learning guidance platform that breaks complex skills into structured roadmaps with curated resources, practical tasks, and milestones.
+| Platform             | Progress                    |
+| :------------------- | :-------------------------- |
+| 🟡 **LeetCode**      | 200+ problems solved        |
+| 🟤 **SkillRack**     | 1250+ problems • 389 Bronze |
+| 🔵 **CodeChef**      | 180+ problems               |
+| 🟢 **GeeksforGeeks** | 250+ problems               |
 
 ---
 
 ## 🏆 Achievements
 
-- 🥇 **1st Place** — PRASHIDI, National Level Project Expo (2025)
-- 🥈 **2nd Place** — FRESHATHON, Intra College Hackathon (2025)
-- 🏅 **Dr. Kalam Young Achiever Award** (2025)
+* 🥇 **1st Place** — National Level Project Expo
+* 🥈 **2nd Place** — Freshathon 3.0
+* 🏅 **Dr. Kalam Young Achiever Award — 2025**
+* 🏆 **Kongu Engineering College — 1st Place**
+* 🏆 **National / College Hackathon Winner**
+* 🥇 Multiple project-expo and hackathon recognitions
 
 ---
 
-## 🚀 Projects
+## ☁️ Certifications
 
-### 🌾 INTELLIFARM — AI Powered Smart Agriculture Platform
-> Flutter-based mobile app connecting farmers, dealers & drivers on a unified platform.
-- 🌦️ Real-time weather updates & soil moisture monitoring
-- 🏛️ Government scheme information for farmers
-- 🚚 Dealer-to-farmer communication & transport coordination
+### AWS
 
----
+**AWS Certified Cloud Practitioner**
 
-### 🏃 ATHLETE CONNECT — AI Sports Talent Assessment Platform
-> Flutter app with AI/ML models using MediaPipe & TensorFlow Lite for athlete analysis.
-- 🤸 Pose estimation, rep counting & cheat detection (push-ups, sit-ups)
-- 🎥 Real-time video analysis with PDF report generation
-- 🔒 Secure data storage with Flask API backend
+Cloud fundamentals covering:
+`EC2` `S3` `IAM` `VPC` `Lambda` `ECS` `EKS` `Fargate` `CloudFront` `Route 53` `ELB` `Auto Scaling`
 
----
+### Oracle
 
-### 💰 Smart Loan & Client Tracking Platform
-> Financial management platform for small-scale finance businesses.
-- 📊 Automated interest calculation & repayment scheduling
-- 📋 Client onboarding & transaction history management
-- 🖥️ Admin dashboard for dues tracking & financial reporting
+**Oracle Agentic AI Certified Foundations Associate**
 
-**Tech Stack:** `Java` `Spring Boot` `MySQL` `REST API` `HTML/CSS/JS` `Postman`
+Focus:
+`Generative AI` `Agentic AI` `AI Foundations`
 
 ---
 
-## 🛠️ Skills
+## 🎯 Current Learning Loop
 
-### Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### Frameworks & Libraries
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-
-### AI/ML & Data Science
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white)
-
-### Databases
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+```text
+              ┌──────────────────────┐
+              │     BUILD            │
+              │  Real-world systems  │
+              └──────────┬───────────┘
+                         ↓
+              ┌──────────────────────┐
+              │     LEARN            │
+              │ AI + Backend + Cloud │
+              └──────────┬───────────┘
+                         ↓
+              ┌──────────────────────┐
+              │     SOLVE            │
+              │ DSA + CS Fundamentals│
+              └──────────┬───────────┘
+                         ↓
+              ┌──────────────────────┐
+              │     SHIP             │
+              │ GitHub + Deployment  │
+              └──────────┬───────────┘
+                         │
+                         └──────→ Repeat
+```
 
 ---
 
-## 💻 Coding Profiles
+## 📈 GitHub Activity
 
-| Platform | Stats |
-|----------|-------|
-| 🟡 **LeetCode** | 150+ problems solved • Max Rating: 1,307 |
-| 🟤 **SkillRack** | 1250+ problems • 389 Bronzes • 4+ Certificates |
-| 🔵 **CodeChef** | 180+ problems • Global Rank: 194,884 |
+<div align="center">
 
----
+<img src="https://github-readme-stats.vercel.app/api?username=Sriram7755&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" height="170"/>
 
-## 📜 Certifications
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Sriram7755&theme=transparent&hide_border=true" height="170"/>
 
-- 🎓 **HTML, CSS & Bootstrap** — Udemy (2024)
-- 🐍 **Python** — Infosys SpringBoard (2025)
-- 🤖 **Generative AI & ChatGPT** — GeeksForGeeks (2025)
+</div>
 
----
+<br/>
 
+<div align="center">
 
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sriram7755&layout=compact&theme=transparent&hide_border=true&langs_count=8" />
+
+</div>
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=srirams&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
-</p>
+## 🌱 What I'm Exploring
 
-<p align="center">⭐ <i>If you like my work, consider starring my repos!</i> ⭐</p>
+```text
+Agentic AI
+    ↓
+Multi-Agent Systems
+    ↓
+RAG + Retrieval
+    ↓
+LLM Applications
+    ↓
+AI + Backend Engineering
+    ↓
+Production-ready AI Systems
+```
+
+I'm especially interested in the space where **AI systems meet real software engineering** — APIs, databases, distributed systems, cloud deployment, observability and reliable AI workflows.
+
+---
+
+## 🔭 Long-Term Direction
+
+> **Become a strong software engineer who can build AI systems end-to-end.**
+
+Not just training models.
+
+Not just calling an LLM API.
+
+But understanding the complete system:
+
+**Problem → Architecture → Backend → Data → Model → AI Workflow → Deployment → Monitoring**
+
+---
+
+<div align="center">
+
+### ⚡ Build. Learn. Solve. Ship.
+
+**If something here helps you, feel free to explore the repositories.**
+
+<br/>
+
+<a href="https://github.com/Sriram7755?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_My_Repositories-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+<br/><br/>
+
+⭐ *Thanks for visiting my profile!*
+
+</div>
